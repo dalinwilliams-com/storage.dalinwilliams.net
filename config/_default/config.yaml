@@ -1,0 +1,14 @@
+baseURL: "https://storage.dalinwilliams.net/"
+locale: "en-US"
+title: "storage.dalinwilliams.net"
+description: "A storage browser for dalinwilliams.net."
+
+module:
+  hugoVersion:
+    extended: true
+
+disableKinds:
+  - "taxonomy"
+  - "term"
+  - "rss"
+  - "sitemap"
