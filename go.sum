@@ -1,2 +1,6 @@
 github.com/dalinwilliams-com/hugo-s3-browser v0.0.0-20260809173215-95281a8edac5 h1:ADX4hGu6IVwCjk9zxnoJmG+E9fE4IjVIUzzaro9i3/A=
 github.com/dalinwilliams-com/hugo-s3-browser v0.0.0-20260809173215-95281a8edac5/go.mod h1:aj+OXZi6ihAIydar/Lvr5rHP6jdc0CqpmjOOGfe4rWk=
+github.com/dalinwilliams-com/hugo-s3-browser v0.1.0 h1:FX+96ZI62uMDsM85uQHF5oVvtO201Y6rHbGtUbbuFig=
+github.com/dalinwilliams-com/hugo-s3-browser v0.1.0/go.mod h1:aj+OXZi6ihAIydar/Lvr5rHP6jdc0CqpmjOOGfe4rWk=
+github.com/dalinwilliams-com/hugo-s3-browser v0.2.0 h1:26vsub3Yx6BKbUt3RP4MYQvhTD5V/jRK2fqHRK9xTZY=
+github.com/dalinwilliams-com/hugo-s3-browser v0.2.0/go.mod h1:aj+OXZi6ihAIydar/Lvr5rHP6jdc0CqpmjOOGfe4rWk=
