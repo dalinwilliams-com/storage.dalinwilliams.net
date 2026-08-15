@@ -1,6 +1,7 @@
 s3browser:
-  bucket: "storage.dalinwilliams.net"
-  region: "us-west-1"
-  endpoint: "https://s3.us-west-1.wasabisys.com"
   pathStyle: true
   siteName: "Storage"
+  maxZipBytes: 1000000000
+  maxZipFiles: 500
+  pageSize: 100
+  displayHost: "Storage Login"
